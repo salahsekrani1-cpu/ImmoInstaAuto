@@ -1,0 +1,15 @@
+# Environnement virtuel
+venv/
+
+# Fichiers secrets
+.env
+
+# Base de données locale
+*.db
+immo.db
+
+# Fichiers temporaires Python et images
+__pycache__/
+*.pyc
+temp.jpg
+static/insta_post.jpg
